@@ -1,0 +1,13 @@
+[GeneralSettings]
+	#Maximum number of armor sets allowed.
+	#Range: 1 ~ 100
+	maxArmorSets = 10
+	#Default number of armor sets given to players.
+	#Range: 1 ~ 100
+	defaultArmorSets = 2
+	#Allow stats from multiple armor sets to stack.
+	allowAttributeStacking = true
+	#Allow equipping the exact same armor piece multiple times.
+	allowDuplicateArmor = true
+	#Force sync armor data every tick (Not recommended for TPS).
+	syncEveryTick = false

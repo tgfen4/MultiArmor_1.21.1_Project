@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All rights reserved"
+[[mods]]
+modId="multiarmor"
+version="1.0.0"
+displayName="Multi Armor Slots"
+description="Allows players to equip multiple armor sets simultaneously."

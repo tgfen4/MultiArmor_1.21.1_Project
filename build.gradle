@@ -1,0 +1,34 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '1.0.14'
+}
+
+version = '1.0.0'
+group = 'com.multiarmor'
+base { archivesName = 'multiarmor' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenLocal()
+    maven { url = 'https://maven.neoforged.net/releases/' }
+    mavenCentral()
+}
+
+neoForge {
+    // Versión estable recomendada para Minecraft 1.21.1
+    version = '21.1.64'
+
+    runs {
+        client { client() }
+        server { server() }
+    }
+
+    mods {
+        multiarmor {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies { }

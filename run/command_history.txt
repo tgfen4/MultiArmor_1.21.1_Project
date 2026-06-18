@@ -1,0 +1,50 @@
+/give @a minecraft:diamond_chestplate
+/give @a minecraft:iron_chestplate
+/multiarmor slots 4
+/multiarmor open
+/multiarmor slots 2
+/multiarmor open
+/multiarmor slots 2
+/multiarmor open
+/multiarmor slots 2
+/multiarmor open
+/multiarmor slots 3
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/gamemode creative
+/multiarmor open
+/multiarmor slots
+/multiarmor slots 2
+/multiarmor open
+/summon minecraft:husk
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/multiarmor slots 2
+/multiarmor open
+/multiarmor slots 1
+/multiarmor slots 3
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/multiarmor slots 3
+/multiarmor open
+/summon minecraft:husk
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/multiarmor slots 3
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/multiarmor slots 1
+/multiarmor open
+/multiarmor slots 4
+/multiarmor open
+/time set day
+/multiarmor open
+/multiarmor slots 3
+/multiarmor open
+/multiarmor slots 3
+/multiarmor open
